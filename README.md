@@ -1,4 +1,7 @@
-# About me
+# About me 🌈🌈🌈
+My name is Heather and I am a Transgender Christian from the city of Pittsburgh. (Go Steelers)
+I am web developer and the proud owner/operator of Transgenderchristian.org.
+I have been working at Bluefission for 1 1/2 years. 
 
 
 **Steelergirl/Steelergirl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
