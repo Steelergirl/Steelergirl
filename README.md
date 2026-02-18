@@ -4,9 +4,7 @@ I am web developer and the proud owner/operator of Transgenderchristian.org.
 I have been working at Bluefission for 1 1/2 years. 
 
 
-**Steelergirl/Steelergirl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
 
 - 🔭 I’m currently working on building my Portfolio
 - 🌱 I’m currently learning AI
